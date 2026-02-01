@@ -1,534 +1,66 @@
-< !doctype html >
-    <
-    html lang = "en" >
-    <
-    head >
-    <
-    meta charset = "utf-8" / >
-    <
-    meta name = "viewport"
-content = "width=device-width, initial-scale=1" / >
-    <
-    title > Ram Lal | Business Analyst < /title> <
-meta name = "description"
-content = "Ram Lal — Business Analyst & MS Business Analytics candidate. SQL, Power BI, BigQuery, Excel. Ex-PwC." / >
-    <
-    style >
-    : root {
-        --bg: #0b0d12;
-      --card: # 121625;
-        --text: #e8ebf5;
-        --muted: #b9c0d9;
-        --line: rgba(255, 255, 255, .10);
-        --accent: #7aa2ff;
-      --accent2: # 8 bf3d0;
-        --shadow: 0 14 px 35 px rgba(0, 0, 0, .35);
-        --radius: 18 px;
-        --max: 1040 px;
-    }
-    *{
-        box - sizing: border - box;
-    }
-body {
-    margin: 0;
-    font - family: ui - sans - serif,
-    system - ui,
-    -apple - system,
-    Segoe UI,
-    Roboto,
-    Helvetica,
-    Arial,
-    "Apple Color Emoji",
-    "Segoe UI Emoji";
-    color: var (--text);
-    background: radial - gradient(1200 px 600 px at 20 % 10 % , rgba(122, 162, 255, .25), transparent 60 % ),
-    radial - gradient(900 px 500 px at 90 % 20 % , rgba(139, 243, 208, .18), transparent 55 % ),
-    linear - gradient(180 deg, #070810 0%, # 0b0 d12 100 % );
-    line - height: 1.55;
-}
-a {
-    color: inherit;text - decoration: none;
-}
-.wrap {
-    max - width: var (--max);
-    margin: 0 auto;
-    padding: 28 px 20 px 60 px;
-}
-header {
-    display: flex;gap: 22 px;align - items: center;justify - content: space - between;
-    border: 1 px solid
-    var (--line);
-    background: rgba(18, 22, 37, .70);
-    backdrop - filter: blur(10 px);
-    padding: 18 px 18 px;
-    border - radius: var (--radius);
-    box - shadow: var (--shadow);
-    position: sticky;top: 14 px;z - index: 10;
-}
-.brand {
-    display: flex;gap: 14 px;align - items: center;
-}
-.avatar {
-    width: 48 px;height: 48 px;border - radius: 14 px;
-    border: 1 px solid
-    var (--line);
-    background: linear - gradient(135 deg, rgba(122, 162, 255, .35), rgba(139, 243, 208, .20));
-    display: grid;place - items: center;
-    font - weight: 700;
-}
-nav {
-    display: flex;gap: 12 px;flex - wrap: wrap;justify - content: flex - end;
-}
-.navlink {
-    font - size: 14 px;
-    padding: 8 px 10 px;
-    border - radius: 12 px;
-    border: 1 px solid transparent;
-    color: var (--muted);
-}
-.navlink: hover {
-        border - color: var (--line);
-        color: var (--text);
-        background: rgba(255, 255, 255, .03);
-    }
-    .hero {
-        margin - top: 22 px;
-        display: grid;
-        grid - template - columns: 1.3 fr .7 fr;
-        gap: 18 px;
-        align - items: stretch;
-    }
-@media(max - width: 900 px) {
-        .hero {
-            grid - template - columns: 1 fr;
-        }
-        header {
-            position: static;
-        }
-        nav {
-            justify - content: flex - start;
-        }
-    }
-    .card {
-        border: 1 px solid
-        var (--line);
-        background: rgba(18, 22, 37, .72);
-        backdrop - filter: blur(10 px);
-        border - radius: var (--radius);
-        box - shadow: var (--shadow);
-        padding: 22 px;
-    }
-    .kicker {
-        display: inline - flex;gap: 8 px;align - items: center;
-        font - size: 13 px;
-        color: var (--muted);
-        border: 1 px solid
-        var (--line);
-        padding: 6 px 10 px;
-        border - radius: 999 px;
-        background: rgba(255, 255, 255, .02);
-    }
-h1 {
-    margin: 12 px 0 10 px;font - size: clamp(28 px, 3.2 vw, 44 px);line - height: 1.1;
-}
-.subtitle {
-    color: var (--muted);font - size: 16 px;margin: 0 0 16 px;
-}
-.actions {
-    display: flex;gap: 10 px;flex - wrap: wrap;margin - top: 14 px;
-}
-.btn {
-    display: inline - flex;align - items: center;justify - content: center;gap: 10 px;
-    padding: 10 px 14 px;
-    border - radius: 14 px;
-    border: 1 px solid
-    var (--line);
-    background: rgba(255, 255, 255, .03);
-    font - weight: 600;
-    font - size: 14 px;
-}
-.btn: hover {
-        background: rgba(255, 255, 255, .06);
-    }
-    .btn.primary {
-        background: linear - gradient(135 deg, rgba(122, 162, 255, .32), rgba(139, 243, 208, .20));
-        border - color: rgba(122, 162, 255, .35);
-    }
-    .grid2 {
-        display: grid;grid - template - columns: 1 fr 1 fr;gap: 14 px;
-    }
-@media(max - width: 700 px) {
-        .grid2 {
-            grid - template - columns: 1 fr;
-        }
-    }
-    .pill {
-        display: inline - flex;align - items: center;
-        padding: 8 px 10 px;
-        border - radius: 999 px;
-        border: 1 px solid
-        var (--line);
-        color: var (--muted);
-        font - size: 13 px;
-        background: rgba(255, 255, 255, .02);
-        margin: 6 px 6 px 0 0;
-        white - space: nowrap;
-    }
-section {
-    scroll - margin - top: 96 px;
-    margin - top: 18 px;
-}
-h2 {
-    margin: 0 0 10 px;font - size: 20 px;
-}
-.muted {
-    color: var (--muted);
-}
-.item {
-    padding: 14 px 0;border - top: 1 px solid
-    var (--line);
-}
-.item: first - of - type {
-        border - top: none;
-        padding - top: 0;
-    }
-    .row {
-        display: flex;justify - content: space - between;gap: 14 px;align - items: baseline;flex - wrap: wrap;
-    }
-    .role {
-        font - weight: 700;
-    }
-    .where {
-        color: var (--muted);
-    }
-    .when {
-        color: var (--muted);font - size: 13 px;
-    }
-ul {
-    margin: 10 px 0 0;padding - left: 18 px;
-}
-li {
-    margin: 6 px 0;color: var (--muted);
-}
-footer {
-    margin - top: 20 px;
-    text - align: center;
-    color: var (--muted);
-    font - size: 13 px;
-}
-.tiny {
-    font - size: 12 px;
-    color: var (--muted);
-}
-.split {
-    display: grid;grid - template - columns: 1 fr 1 fr;gap: 14 px;
-}
-@media(max - width: 900 px) {
-        .split {
-            grid - template - columns: 1 fr;
-        }
-    } <
-    /style> < /
-head > <
-    body >
-    <
-    div class = "wrap" >
-    <
-    header >
-    <
-    div class = "brand" >
-    <
-    div class = "avatar"
-aria - hidden = "true" > RL < /div> <
-div >
-    <
-    div style = "font-weight:800" > Ram Lal < /div> <
-div class = "tiny" > Business Analyst• MS Business Analytics < /div> < /
-div > <
-    /div> <
-nav aria - label = "Primary" >
-    <
-    a class = "navlink"
-href = "#about" > About < /a> <
-a class = "navlink"
-href = "#skills" > Skills < /a> <
-a class = "navlink"
-href = "#experience" > Experience < /a> <
-a class = "navlink"
-href = "#education" > Education < /a> <
-a class = "navlink"
-href = "#projects" > Projects < /a> <
-a class = "navlink"
-href = "#contact" > Contact < /a> < /
-nav > <
-    /header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ram Lal | Business Analyst</title>
 
-    <
-    div class = "hero" >
-    <
-    div class = "card" >
-    <
-    div class = "kicker" > 📊Data - driven• Process improvement• Stakeholder - first < /div> <
-h1 > Business Analyst who turns complex data into clear decisions. < /h1> <
-p class = "subtitle" >
-Graduate student(MS Business Analytics) with a strong accounting & finance foundation and consulting experience(ex - PwC network).
-Skilled in SQL, Power BI, BigQuery, and Excel to deliver dashboards, automation, and insights. <
-    /p> <
-div class = "actions" >
-<
-a class = "btn primary"
-href = "#contact" > Contact < /a> <
-a class = "btn"
-href = "#projects" > View Projects < /a> <!--Replace these with your real links-- > <
-a class = "btn"
-href = "https://www.linkedin.com/in/ramlal-businessanalyst"
-target = "_blank"
-rel = "noreferrer" > LinkedIn < /a> <
-a class = "btn"
-href = "mailto:ramkukreja03@gmail.com" > Email < /a> < /
-div > <
-    p class = "tiny"
-style = "margin-top:12px;" > Open to: Business Analyst / Data Analyst roles• Jersey City, NJ(open to opportunities) < /p> < /
-div >
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0d12;
+      color: #e8ebf5;
+    }
+    .container {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+      color: #b9c0d9;
+      line-height: 1.6;
+    }
+    .badge {
+      display: inline-block;
+      background: #1a1f35;
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+    .buttons a {
+      display: inline-block;
+      margin-right: 12px;
+      margin-top: 20px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: #7aa2ff;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
 
-    <
-    div class = "card" >
-    <
-    h2 > Highlights < /h2> <
-div class = "item" >
-<
-div class = "row" >
-<
-div class = "role" > SQL validation < /div> <
-div class = "when" > 99 % accuracy < /div> < /
-div > <
-    div class = "muted" > Customer record migration with reduced post - launch errors. < /div> < /
-div > <
-    div class = "item" >
-    <
-    div class = "row" >
-    <
-    div class = "role" > KPI dashboards < /div> <
-div class = "when" > 5 delivered < /div> < /
-div > <
-    div class = "muted" > Power BI + Excel dashboards to improve decision speed. < /div> < /
-div > <
-    div class = "item" >
-    <
-    div class = "row" >
-    <
-    div class = "role" > ERP testing < /div> <
-div class = "when" > 3 phases led < /div> < /
-div > <
-    div class = "muted" > Resolved recurring issues to ensure smooth launch. < /div> < /
-div > <
-    /div> < /
-div >
+<body>
+  <div class="container">
+    <div class="badge">📊 Data-driven • Consulting • Analytics</div>
+    <h1>Ram Lal</h1>
+    <p>
+      Business Analyst & MS Business Analytics graduate student at Montclair State University.
+      Ex-PwC (A. F. Ferguson). Skilled in SQL, Power BI, BigQuery, and Excel.
+    </p>
 
-    <
-    section id = "about"
-class = "card" >
-<
-h2 > About < /h2> <
-p class = "muted" >
-I’ m a Business Analyst with a strong foundation in accounting and finance, currently expanding my expertise through a Master of Science in Business Analytics at Montclair State University.I enjoy solving problems, improving processes, and helping teams make smarter,
-    data - driven decisions.I translate business needs into technical deliverables using SQL, Power BI, BigQuery, and Excel. <
-    /p> < /
-section >
-
-    <
-    section id = "skills"
-class = "card" >
-<
-h2 > Skills < /h2> <
-div >
-    <
-    span class = "pill" > SQL < /span> <
-span class = "pill" > Power BI < /span> <
-span class = "pill" > BigQuery < /span> <
-span class = "pill" > Excel < /span> <
-span class = "pill" > Dashboarding < /span> <
-span class = "pill" > Reporting < /span> <
-span class = "pill" > Requirement Gathering < /span> <
-span class = "pill" > Stakeholder Communication < /span> <
-span class = "pill" > Process Improvement < /span> <
-span class = "pill" > ERP(Finance / Procurement / Inventory) < /span> < /
-div > <
-    p class = "tiny"
-style = "margin-top:10px;" > Top skills on LinkedIn: Accounts Payable, Accounts Receivable, Cash Flow Management < /p> < /
-section >
-
-    <
-    section id = "experience"
-class = "card" >
-<
-h2 > Experience < /h2>
-
-    <
-    div class = "item" >
-    <
-    div class = "row" >
-    <
-    div >
-    <
-    div class = "role" > Associate I— Functional Consultant < /div> <
-div class = "where" > A.F.Ferguson & Co.(PwC network)• Karachi, Pakistan < /div> < /
-div > <
-    div class = "when" > Jul 2023– Jun 2024 < /div> < /
-div > <
-    ul >
-    <
-    li > Migrated customer records with SQL validation(99 % accuracy), reducing post - launch errors by~40 % . < /li> <
-li > Designed and delivered 5 KPI dashboards in Power BI and Excel, improving executive decision speed by~25 % . < /li> <
-li > Led 3 critical testing phases and resolved recurring issues to ensure a smooth ERP launch. < /li> <
-li > Automated reporting workflows, reducing manual processing time by~20 % . < /li> <
-li > Configured and optimized ERP modules(finance, procurement, inventory), reducing downtime by~30 % post - launch. < /li> < /
-ul > <
-    /div>
-
-    <
-    div class = "item" >
-    <
-    div class = "row" >
-    <
-    div >
-    <
-    div class = "role" > Business & Risk Consulting < /div> <
-div class = "where" > A.F.Ferguson & Co.(PwC network)• Karachi, Pakistan < /div> < /
-div > <
-    div class = "when" > Mar 2023– Jun 2023 < /div> < /
-div > <
-    ul >
-    <
-    li > Supported 4 + client projects with process documentation and risk analysis. < /li> <
-li > Validated risk assessment data
-for Oracle EBS implementation(98 % accuracy) to reduce operational risk. < /li> <
-li > Identified 5 + risk mitigation opportunities and contributed to process improvement initiatives. < /li> <
-li > Prepared client presentations and functional documentation to improve team efficiency. < /li> < /
-ul > <
-    /div>
-
-    <
-    div class = "item" >
-    <
-    div class = "row" >
-    <
-    div >
-    <
-    div class = "role" > Finance Intern < /div> <
-div class = "where" > Silver Sky Travel and Tourism• Karachi, Pakistan < /div> < /
-div > <
-    div class = "when" > Jun 2022– Aug 2022 < /div> < /
-div > <
-    ul >
-    <
-    li > Managed daily records and invoices in Excel to improve accuracy and organization. < /li> <
-li > Supported cost analysis of travel packages to improve pricing and profitability decisions. < /li> <
-li > Reconciled customer / vendor payments and followed up on pending amounts to improve cash flow. < /li> < /
-ul > <
-    /div> < /
-section >
-
-    <
-    div class = "split" >
-    <
-    section id = "education"
-class = "card" >
-<
-h2 > Education < /h2> <
-div class = "item" >
-<
-div class = "row" >
-<
-div class = "role" > Montclair State University < /div> <
-div class = "when" > Sep 2024– Dec 2025 < /div> < /
-div > <
-    div class = "muted" > Master of Science(MS), Business Analytics < /div> < /
-div > <
-    div class = "item" >
-    <
-    div class = "row" >
-    <
-    div class = "role" > Sukkur IBA University < /div> <
-div class = "when" > 2019– 2023 < /div> < /
-div > <
-    div class = "muted" > Bachelor’ s, Accounting and Finance < /div> < /
-div > <
-    /section>
-
-    <
-    section class = "card" >
-    <
-    h2 > Certifications < /h2> <
-div class = "item" > < div class = "role" > Introduction to Power BI < /div></div >
-    <
-    div class = "item" > < div class = "role" > Joining Data in SQL < /div></div >
-    <
-    div class = "item" > < div class = "role" > Intermediate SQL < /div></div >
-    <
-    div class = "item" > < div class = "role" > Academic Process Mining Fundamentals < /div></div >
-    <
-    /section> < /
-div >
-
-    <
-    section id = "projects"
-class = "card" >
-<
-h2 > Projects < /h2> <
-p class = "muted" >
-Add 2– 4 projects here.If you share your project links(GitHub / Power BI / Tableau), I’ ll write these as strong portfolio
-case studies. <
-    /p>
-
-    <
-    div class = "grid2" >
-    <
-    div class = "card"
-style = "padding:16px;" >
-    <
-    div class = "role" > Project Title #1</div>
-          <div class= "muted" > Problem→ Approach→ Tools→ Impact(1– 2 lines) < /div> <
-p class = "tiny" > Tools: SQL, Power BI• Link: add URL < /p> < /
-div > <
-    div class = "card"
-style = "padding:16px;" >
-    <
-    div class = "role" > Project Title #2</div>
-          <div class= "muted" > Problem→ Approach→ Tools→ Impact(1– 2 lines) < /div> <
-p class = "tiny" > Tools: BigQuery, Excel• Link: add URL < /p> < /
-div > <
-    /div> < /
-section >
-
-    <
-    section id = "contact"
-class = "card" >
-<
-h2 > Contact < /h2> <
-p class = "muted" > Best way to reach me: < /p> <
-div class = "actions" >
-<
-a class = "btn primary"
-href = "mailto:ramkukreja03@gmail.com" > ramkukreja03 @gmail.com < /a> <
-a class = "btn"
-href = "https://www.linkedin.com/in/ramlal-businessanalyst"
-target = "_blank"
-rel = "noreferrer" > LinkedIn Profile < /a> < /
-div > <
-    p class = "tiny"
-style = "margin-top:10px;" > Tip: Add a resume PDF link and your project links to improve recruiter conversion. < /p> < /
-section >
-
-    <
-    footer > © < span id = "y" > < /span> Ram Lal • Built with HTML/CSS•
-Hosted on GitHub Pages / Netlify <
-    /footer> < /
-div >
-
-    <
-    script >
-    document.getElementById("y").textContent = new Date().getFullYear(); <
-/script> < /
-body > <
-    /html>
+    <div class="buttons">
+      <a href="mailto:ramkukreja03@gmail.com">Email Me</a>
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</body>
+</html>
